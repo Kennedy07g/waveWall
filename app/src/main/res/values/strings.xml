@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">WaveWall</string>
+    <string name="status_idle">Nothing playing</string>
+    <string name="subtitle">Your wallpaper, tuned to your music</string>
+    <string name="button_enable">Enable WaveWall</string>
+</resources>
