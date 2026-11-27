@@ -1,5 +1,7 @@
 # WaveWall
 
+<img src="screenshots/icon.png" width="120" alt="WaveWall icon">
+
 Android app that turns your home and lock screen wallpaper into artwork for the song you're listening to. When music plays, WaveWall builds a wallpaper from the album art. When it stops, your original wallpaper comes back.
 
 ## Features
